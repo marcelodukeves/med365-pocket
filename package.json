@@ -1,0 +1,31 @@
+{
+  "name": "med365-pocket",
+  "version": "1.0.0",
+  "description": "API REST para gestão de especialidades e médicos (Med365 Pocket)",
+  "main": "dist/servidor.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/servidor.ts",
+    "build": "tsc",
+    "start": "node dist/servidor.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marcelodukeves/med365-pocket.git"
+  },
+  "keywords": [],
+  "author": "Marcelo Dukeveis",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/marcelodukeves/med365-pocket/issues"
+  },
+  "homepage": "https://github.com/marcelodukeves/med365-pocket#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.20.8",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "~5.9.0"
+  }
+}
