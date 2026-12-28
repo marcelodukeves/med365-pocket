@@ -1,4 +1,5 @@
 ﻿import express from "express";
+import { rotaNaoEncontrada, tratadorDeErros } from "./middlewares/tratadorDeErros";
 
 export const app = express();
 
@@ -9,3 +10,9 @@ app.use(express.json());
 app.get("/saude", (_req, res) => {
   res.status(200).json({ status: "ok", aplicacao: "Med365 Pocket" });
 });
+
+// As rotas de especialidades e médicos entram aqui nas próximas partes
+
+// Estes dois middlewares devem ficar sempre por último
+app.use(rotaNaoEncontrada);
+app.use(tratadorDeErros);
