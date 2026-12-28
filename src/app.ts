@@ -1,5 +1,6 @@
 ﻿import express from "express";
 import { rotasEspecialidades } from "./rotas/especialidades.rotas";
+import { rotasMedicos } from "./rotas/medicos.rotas";
 import { rotaNaoEncontrada, tratadorDeErros } from "./middlewares/tratadorDeErros";
 
 export const app = express();
@@ -13,7 +14,7 @@ app.get("/saude", (_req, res) => {
 });
 
 app.use("/especialidades", rotasEspecialidades);
-// A rota de médicos entra aqui na Parte 6
+app.use("/medicos", rotasMedicos);
 
 // Estes dois middlewares devem ficar sempre por último
 app.use(rotaNaoEncontrada);
